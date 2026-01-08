@@ -1,2 +1,9 @@
 # wordpress-theme-practice
-wordpress-theme-practice Learning WordPress theme development using PHP template files and responsive design.  php-mysql-web-app Practice project for building dynamic web pages using PHP and MySQL.  responsive-frontend-website Responsive website built using HTML, CSS, and basic JavaScript.
+
+Learning WordPress theme development using PHP template files and responsive design.
+
+## Focus
+- WordPress theme architecture
+- PHP template files (header.php, footer.php, index.php)
+- WordPress Loop
+- HTML & CSS for responsive layouts
